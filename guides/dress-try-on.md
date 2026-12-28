@@ -46,6 +46,6 @@ No. Fabric weight, stretch and comfort are things you check when it arrives.
 
 ## Related
 
-[Outfits](outfit-try-on-ai-clothes-changer.md) · [Choosing a photo](photo-for-virtual-try-on.md) · [Hair](hairstyle-hair-color-try-on.md)
+[Wedding dresses](wedding-dress-try-on.md) · [Outfits](outfit-try-on-ai-clothes-changer.md) · [Choosing a photo](photo-for-virtual-try-on.md) · [Hair](hairstyle-hair-color-try-on.md)
 
 AnyTry.app is for adults 18 and over. Use your own photo or one you have permission to use. [Pricing](../docs/pricing.md) · [Privacy and safety](../docs/privacy-and-safety.md)

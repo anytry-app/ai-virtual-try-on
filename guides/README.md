@@ -9,6 +9,7 @@ Practical guides to what you can do with [AnyTry.app](https://anytry.app/en/) an
 | [How to use AnyTry.app](how-to-use-anytry-app.md) | Every step with pictures, on phone and computer |
 | [Outfits and AI clothes changer](outfit-try-on-ai-clothes-changer.md) | Change clothes in a photo and compare outfits |
 | [Dresses](dress-try-on.md) | Prom, wedding guest, evening and everyday dresses |
+| [Wedding dresses](wedding-dress-try-on.md) | Compare gowns at home before the bridal salon |
 | [Swimsuits and bikinis](swimsuit-bikini-try-on.md) | One-pieces, bikinis and tankinis on your own photo |
 | [Bras and lingerie](bra-lingerie-try-on.md) | Compare styles privately before you order |
 | [Hairstyles and hair color](hairstyle-hair-color-try-on.md) | Bangs, bobs and new shades before the salon |
