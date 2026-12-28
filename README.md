@@ -4,7 +4,7 @@
 
 This is the user guide: what AnyTry.app does, how to use each tool, what it costs and how your photos are handled. You don't need any technical knowledge. Store owners will find their part at the end.
 
-[Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Chrome extension](chrome-extension/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
+[Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Chrome extension](chrome-extension/README.md) · [Plugin for your website](docs/install-try-on-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
 
 ![AnyTry.app virtual try-on website: your photo on one side, the outfit on the other](https://anytry.app/img/brand/anytry-app-ai-virtual-try-on.jpg)
 
@@ -125,6 +125,7 @@ More: [Platforms](docs/platforms.md).
 | [Try on clothes](docs/try-on-clothes.md) | Outfits, dresses, swimsuits, bikinis, bras and AI clothes changer |
 | [Platforms](docs/platforms.md) | Website, web app, Telegram, Chrome, Wix |
 | [Pricing](docs/pricing.md) | Free first try-on, packs, subscription, cancelling |
+| [Plugin for your website](docs/install-try-on-button.md) | Add a virtual try-on button to an online store, step by step |
 | [Privacy and safety](docs/privacy-and-safety.md) | Photos, deletion, age rules |
 | [Troubleshooting](docs/troubleshooting.md) | Links, photos, payments |
 | [FAQ](docs/faq.md) | 30 short answers |
@@ -144,7 +145,7 @@ Let shoppers see your clothes on their own photo. It is free for the store and n
 
 - **Wix:** [AnyTry.app in the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on)
 - **WooCommerce:** [free plugin](woocommerce/README.md)
-- **Any other site:** [button for stores](docs/store-button.md) or a [plain link](docs/link-format.md)
+- **Any other site:** [one line of code](docs/install-try-on-button.md) puts the button by the cart, on the product photo or in the corner of the page. A [plain link](docs/link-format.md) works too
 
 ## Contact
 
