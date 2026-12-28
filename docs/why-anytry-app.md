@@ -26,7 +26,7 @@ You don't have to take our word for it. The first photo try-on on the website is
 
 ## Models that keep improving
 
-AI image generation changes quickly, and a service that stands still falls behind. We update our try-on models and the app regularly, with three goals: closer detail, a more natural look and less waiting. Updates arrive on the website by themselves, so there is nothing to install.
+AI image generation changes quickly, and a service that stands still falls behind. We update the models we use and the app regularly, with three goals: closer detail, a more natural look and less waiting. Updates arrive on the website by themselves, so there is nothing to install.
 
 Some recent changes, all listed on [What's new](https://anytry.app/en/updates):
 
@@ -37,6 +37,10 @@ Some recent changes, all listed on [What's new](https://anytry.app/en/updates):
 | December 5, 2026 | Turbo: up to 10 items in one go |
 | December 4, 2026 | HEIC photos from a phone are accepted as they are |
 | November 19, 2026 | Photos taken from the back or the side are designed to keep their angle |
+
+## Our own development team
+
+AnyTry.app has its own development department. The same team builds the website, the web app, the [Chrome extension](../chrome-extension/README.md) and the [buttons for online stores](store-button.md). It also chooses, tests and sets up the AI models behind each tool. That is why new features and fixes come out often, and why feedback sent to support reaches the people who build the product.
 
 ## What makes AnyTry.app different
 
