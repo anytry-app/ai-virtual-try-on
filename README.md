@@ -46,6 +46,10 @@ Yes, the first photo try-on on the website is free in [45 countries and regions]
 | Virtual nail try-on | Nail art on a photo of your hand | [Nails](https://anytry.app/en/nail-art-try-on) |
 | Tattoo try-on | Design, size and placement on your skin | [Tattoos](https://anytry.app/en/tattoo-try-on) |
 
+![AI clothes changer before and after: two people, two outfits](images/outfit-try-on-before-after.jpg)
+
+*Examples. The people are AI-generated models. More pictures are in the [guides](guides/README.md).*
+
 Questions about outfits, swimsuits or changing clothes in a photo: [Try on clothes](docs/try-on-clothes.md). Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
 
 ## Video: see yourself moving in the outfit
