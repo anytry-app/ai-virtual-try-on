@@ -44,6 +44,9 @@ Yes, the first photo try-on on the website is free in [45 countries and regions]
 | Hair color try-on | A new color before you dye | [Hair color](https://anytry.app/en/hair-color-try-on) |
 | Virtual makeup try-on | A makeup look on your own photo | [Makeup](https://anytry.app/en/makeup-try-on) |
 | Virtual nail try-on | Nail art on a photo of your hand | [Nails](https://anytry.app/en/nail-art-try-on) |
+| AI stylist | Outfit ideas for an occasion on your own photo | [Stylist](https://anytry.app/en/ai-stylist) |
+| Glasses and jewelry | Frames, earrings, necklaces and bracelets on you | [Glasses](https://anytry.app/en/glasses-try-on) · [Jewelry](https://anytry.app/en/jewelry-try-on) |
+| Change pose or place | A new pose, background or shot of the same you | [How it works](guides/change-scene-pose-edit-photo.md) |
 | Tattoo try-on | Design, size and placement on your skin | [Tattoos](https://anytry.app/en/tattoo-try-on) |
 
 ![AI clothes changer before and after: two people, two outfits](images/outfit-try-on-before-after.jpg)
@@ -79,6 +82,8 @@ Point at a product photo in an online store, click **Try on in AnyTry**, and see
 - [Makeup, brows and lashes](guides/makeup-brows-lashes-try-on.md)
 - [Nails](guides/nail-art-try-on.md)
 - [Tattoos](guides/tattoo-try-on.md)
+- [Change the scene, pose or background](guides/change-scene-pose-edit-photo.md)
+- [AI stylist, clothes color and accessories](guides/ai-stylist-clothes-color-accessories.md)
 - [AI photoshoots and video](guides/ai-photoshoot-animate-photo.md)
 - [Choosing a photo](guides/photo-for-virtual-try-on.md)
 - [Virtual try-on for online stores](guides/virtual-try-on-for-online-stores.md)
