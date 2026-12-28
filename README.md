@@ -4,7 +4,7 @@
 
 This repository is the technical documentation: how the service works, what each tool does, the link format, and the free "Try it on" button for online stores.
 
-[Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
+[Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Chrome extension](chrome-extension/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
 
 ![AnyTry.app virtual try-on website: your photo on one side, the outfit on the other](https://anytry.app/img/brand/anytry-app-ai-virtual-try-on.jpg)
 
@@ -48,6 +48,14 @@ Yes, the first photo try-on on the website is free in [45 countries and regions]
 
 Questions about outfits, swimsuits or changing clothes in a photo: [Try on clothes](docs/try-on-clothes.md). Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
 
+## Chrome extension: try on from any store page
+
+Point at a product photo in an online store, click **Try on in AnyTry**, and see the item on you in a side panel next to the store.
+
+**[Add to Chrome](https://chromewebstore.google.com/detail/anytry-ai-virtual-try-on/opgedccibnnlmdmmfkjfhcchjmfogohk)** · [How it works](chrome-extension/README.md)
+
+![AnyTry.app Chrome extension with a virtual try-on result next to a store page](images/anytry-chrome-extension-side-panel.jpg)
+
 ## Guides
 
 - [How to use AnyTry.app, step by step](guides/how-to-use-anytry-app.md)
@@ -74,7 +82,7 @@ Free conversion tables in CSV and JSON: [bras, swimsuits and S/M/L](sizes/README
 | Website | [anytry.app](https://anytry.app/en/) in any browser |
 | iPhone and Android | Web app at [app.anytry.app](https://app.anytry.app/), added to the home screen |
 | Telegram | [@anytry_bot](https://t.me/anytry_bot) |
-| Chrome | [AnyTry extension](https://chromewebstore.google.com/detail/anytry-ai-virtual-try-on/opgedccibnnlmdmmfkjfhcchjmfogohk) for store pages |
+| Chrome | [AnyTry extension](https://chromewebstore.google.com/detail/anytry-ai-virtual-try-on/opgedccibnnlmdmmfkjfhcchjmfogohk) for store pages, [guide](chrome-extension/README.md) |
 | Wix stores | [AnyTry.app in the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on) |
 
 More: [Platforms](docs/platforms.md).
