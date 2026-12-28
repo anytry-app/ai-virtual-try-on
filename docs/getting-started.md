@@ -23,7 +23,7 @@ Use your own photo, or one you have permission to use. For swimwear and lingerie
 | Screenshot | The store blocks its links, or you saw the item on social media |
 | Your own picture | You want to combine something you already own |
 | Catalog | You don't have an item in mind yet |
-| Chrome extension | You are already on the store's page |
+| [Chrome extension](../chrome-extension/README.md) | You are already on the store's page |
 
 ## 3. Start the try-on
 

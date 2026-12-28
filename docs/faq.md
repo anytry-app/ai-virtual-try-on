@@ -60,7 +60,7 @@ Pick a ready item under **Or pick** or in the catalog.
 
 ### 14. Which stores work?
 
-Almost any online store. Paste the product link, and if the store blocks it, use a screenshot.
+Almost any online store. Paste the product link, and if the store blocks it, use a screenshot. On a computer, the [Chrome extension](../chrome-extension/README.md) adds a try-on button to store pages.
 
 ### 15. Can it tell me my size?
 

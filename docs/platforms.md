@@ -19,4 +19,4 @@ There is nothing to download from an app store.
 
 ## Chrome extension
 
-The extension adds a try-on button on store pages, so you don't have to copy links. If the button doesn't show, check that it isn't switched off for that site in the AnyTry panel.
+[Installation and steps](../chrome-extension/README.md). The extension adds a try-on button on store pages, so you don't have to copy links. If the button doesn't show, check that it isn't switched off for that site in the AnyTry panel.
