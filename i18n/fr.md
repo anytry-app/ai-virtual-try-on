@@ -6,6 +6,9 @@ AnyTry.app est une cabine d’essayage virtuelle : tu ajoutes ta photo et un art
 
 **[AnyTry.app · Français](https://anytry.app/fr/)**
 
+- [Essayer des vêtements en ligne avec sa photo : guide étape par étape](fr/how-to-use-anytry-app.md)
+- [Essayage virtuel en vidéo : vois les vêtements bouger sur toi](fr/ai-video-try-on.md)
+
 ## Comment essayer des vêtements en ligne
 
 1. Ajoute une photo de toi, de préférence en pied.

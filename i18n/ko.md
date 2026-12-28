@@ -6,6 +6,9 @@ AnyTry.app은 내 사진에 옷을 입혀 보는 AI 가상 피팅 서비스입�
 
 **[AnyTry.app · 한국어](https://anytry.app/ko/)**
 
+- [내 사진으로 옷을 온라인에서 입어보는 방법: 단계별 안내](ko/how-to-use-anytry-app.md)
+- [영상 가상 피팅: 움직이는 내 모습으로 옷 확인하기](ko/ai-video-try-on.md)
+
 ## 온라인으로 옷 입어보는 방법
 
 1. 내 사진을 올리세요. 전신 사진이 가장 좋습니다.

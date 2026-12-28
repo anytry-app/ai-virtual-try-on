@@ -6,6 +6,9 @@ W AnyTry.app dodajesz swoje zdjęcie i rzecz z niemal dowolnego sklepu interneto
 
 **[AnyTry.app · Polski](https://anytry.app/pl/)**
 
+- [Jak przymierzyć ubrania online na swoim zdjęciu: krok po kroku](pl/how-to-use-anytry-app.md)
+- [Wirtualna przymierzalnia wideo: zobacz ubranie na sobie w ruchu](pl/ai-video-try-on.md)
+
 ## Jak przymierzyć ubrania online
 
 1. Dodaj swoje zdjęcie, najlepiej całej sylwetki.

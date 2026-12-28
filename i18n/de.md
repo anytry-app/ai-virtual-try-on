@@ -6,6 +6,9 @@ Mit AnyTry.app kannst du Kleidung online anprobieren: Du lädst dein Foto hoch, 
 
 **[AnyTry.app · Deutsch](https://anytry.app/de/)**
 
+- [Kleidung online anprobieren mit eigenem Foto: Schritt für Schritt](de/how-to-use-anytry-app.md)
+- [Virtuelle Anprobe als Video: Kleidung an dir in Bewegung sehen](de/ai-video-try-on.md)
+
 ## So geht die virtuelle Anprobe
 
 1. Lade ein Foto von dir hoch, am besten ein Ganzkörperfoto.

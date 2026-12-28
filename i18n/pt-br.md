@@ -6,6 +6,9 @@ No AnyTry.app você envia sua foto, adiciona uma peça de quase qualquer loja on
 
 **[AnyTry.app · Português (Brasil)](https://anytry.app/pt-br/)**
 
+- [Como experimentar roupas online com a sua foto: passo a passo](pt-br/how-to-use-anytry-app.md)
+- [Provador virtual em vídeo: veja a roupa em movimento em você](pt-br/ai-video-try-on.md)
+
 ## Como provar roupas online
 
 1. Envie uma foto sua, de preferência de corpo inteiro.

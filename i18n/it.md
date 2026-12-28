@@ -6,6 +6,9 @@ Con AnyTry.app carichi la tua foto, aggiungi un capo da quasi qualsiasi negozio 
 
 **[AnyTry.app · Italiano](https://anytry.app/it/)**
 
+- [Provare vestiti online con la tua foto: guida passo passo](it/how-to-use-anytry-app.md)
+- [Camerino virtuale in video: guarda i vestiti in movimento su di te](it/ai-video-try-on.md)
+
 ## Come provare vestiti online
 
 1. Carica una tua foto, meglio se a figura intera.

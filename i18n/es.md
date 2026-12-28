@@ -6,6 +6,9 @@ AnyTry.app es un probador virtual: subes tu foto, añades una prenda de casi cua
 
 **[AnyTry.app · Español](https://anytry.app/es/)**
 
+- [Cómo probarte ropa online con tu foto: guía paso a paso](es/how-to-use-anytry-app.md)
+- [Probador virtual en vídeo: mira cómo te queda la ropa en movimiento](es/ai-video-try-on.md)
+
 ## Cómo probarte ropa online
 
 1. Sube una foto tuya, mejor de cuerpo entero.
