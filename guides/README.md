@@ -1,0 +1,21 @@
+# AnyTry.app guides: virtual try-on for clothes, beauty and stores
+
+[← Documentation](../README.md)
+
+Practical guides to what you can do with [AnyTry.app](https://anytry.app/en/) and how to get a good result.
+
+| Guide | What you will learn |
+|---|---|
+| [Outfits and AI clothes changer](outfit-try-on-ai-clothes-changer.md) | Change clothes in a photo and compare outfits |
+| [Dresses](dress-try-on.md) | Prom, wedding guest, evening and everyday dresses |
+| [Swimsuits and bikinis](swimsuit-bikini-try-on.md) | One-pieces, bikinis and tankinis on your own photo |
+| [Bras and lingerie](bra-lingerie-try-on.md) | Compare styles privately before you order |
+| [Hairstyles and hair color](hairstyle-hair-color-try-on.md) | Bangs, bobs and new shades before the salon |
+| [Makeup, brows and lashes](makeup-brows-lashes-try-on.md) | Looks for an event or appointment |
+| [Nails](nail-art-try-on.md) | Shapes, colors and nail art on your hand |
+| [Tattoos](tattoo-try-on.md) | Size and placement before you ink |
+| [AI photoshoots and video](ai-photoshoot-animate-photo.md) | Styled photos, new poses and short videos |
+| [Choosing a photo](photo-for-virtual-try-on.md) | The picture that gives the cleanest result |
+| [Online stores](virtual-try-on-for-online-stores.md) | Add a free try-on button to product pages |
+
+New here? Start with [Getting started](../docs/getting-started.md) or [try it on AnyTry.app](https://anytry.app/en/).
