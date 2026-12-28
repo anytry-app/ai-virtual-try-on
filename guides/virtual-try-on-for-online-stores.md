@@ -19,7 +19,7 @@ Let shoppers see your products on their own photo. The AnyTry.app button is free
 |---|---|
 | Wix | [Install from the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on) |
 | WooCommerce | [Free plugin](../woocommerce/README.md) |
-| Any site with access to HTML | [Button script](../docs/store-button.md) |
+| Any site with access to HTML | [One line of code](../docs/install-try-on-button.md) |
 | Email, social media or a custom button | [Link format](../docs/link-format.md) |
 
 ## Product photos that work well
@@ -50,6 +50,6 @@ Yes. Styles and placement are in [Button for stores](../docs/store-button.md).
 
 ## Related
 
-[Button for stores](../docs/store-button.md) · [Link format](../docs/link-format.md) · [Outfits](outfit-try-on-ai-clothes-changer.md)
+[Install the button](../docs/install-try-on-button.md) · [Button settings](../docs/store-button.md) · [Link format](../docs/link-format.md) · [Outfits](outfit-try-on-ai-clothes-changer.md)
 
 AnyTry.app is for adults 18 and over. Use your own photo or one you have permission to use. [Pricing](../docs/pricing.md) · [Privacy and safety](../docs/privacy-and-safety.md)
