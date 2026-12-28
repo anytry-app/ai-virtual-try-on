@@ -36,3 +36,7 @@ Save it, share it, or try the next item on the same photo. In the app, **Turbo**
 ## Next
 
 [Features](features.md) · [Pricing](pricing.md) · [Troubleshooting](troubleshooting.md)
+
+---
+
+[Open AnyTry.app](https://anytry.app/en/) · [Support](https://anytry.app/support/)

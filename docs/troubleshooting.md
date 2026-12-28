@@ -13,3 +13,7 @@
 | The store button is in the wrong place | Add `<div data-anytry-button></div>` or set `target` |
 
 Support: [hello@anytry.app](mailto:hello@anytry.app) or [@anytry_bot](https://t.me/anytry_bot) in Telegram.
+
+---
+
+[Open AnyTry.app](https://anytry.app/en/) · [Support](https://anytry.app/support/)
