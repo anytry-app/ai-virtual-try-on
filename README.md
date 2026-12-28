@@ -4,7 +4,7 @@
 
 This repository is the technical documentation: how the service works, what each tool does, the link format, and the free "Try it on" button for online stores.
 
-[Open AnyTry.app](https://anytry.app/en/) · [Getting started](docs/getting-started.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
+[Open AnyTry.app](https://anytry.app/en/) · [Getting started](docs/getting-started.md) · [Guides](guides/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
 
 ![AnyTry.app virtual try-on website: your photo on one side, the outfit on the other](https://anytry.app/img/brand/anytry-app-ai-virtual-try-on.jpg)
 
@@ -35,6 +35,20 @@ Your face, figure, pose and background are kept, and only the item changes. Deta
 | Tattoo try-on | Design, size and placement on your skin | [Tattoos](https://anytry.app/en/tattoo-try-on) |
 
 Questions about outfits, swimsuits or changing clothes in a photo: [Try on clothes](docs/try-on-clothes.md). Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
+
+## Guides
+
+- [Outfits and AI clothes changer](guides/outfit-try-on-ai-clothes-changer.md)
+- [Dresses](guides/dress-try-on.md)
+- [Swimsuits and bikinis](guides/swimsuit-bikini-try-on.md)
+- [Bras and lingerie](guides/bra-lingerie-try-on.md)
+- [Hairstyles and hair color](guides/hairstyle-hair-color-try-on.md)
+- [Makeup, brows and lashes](guides/makeup-brows-lashes-try-on.md)
+- [Nails](guides/nail-art-try-on.md)
+- [Tattoos](guides/tattoo-try-on.md)
+- [AI photoshoots and video](guides/ai-photoshoot-animate-photo.md)
+- [Choosing a photo](guides/photo-for-virtual-try-on.md)
+- [Virtual try-on for online stores](guides/virtual-try-on-for-online-stores.md)
 
 ## Where it works
 
