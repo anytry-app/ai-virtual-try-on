@@ -130,7 +130,7 @@ Adults 18 and over, with their own photo or one they have permission to use. Req
 
 ### 29. How do I add virtual try-on to my store?
 
-Use the free [button for any site](store-button.md), the [WooCommerce plugin](../woocommerce/README.md) or the [Wix app](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on). No API key is needed.
+Use the free [button for any site](install-try-on-button.md), the [WooCommerce plugin](../woocommerce/README.md) or the [Wix app](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on). No API key is needed.
 
 ### 30. Is AnyTry.app the same as anytry.pl?
 

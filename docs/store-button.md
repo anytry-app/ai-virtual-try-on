@@ -2,11 +2,13 @@
 
 [← Documentation](../README.md)
 
+**New here? Start with [How to add the button to your website](install-try-on-button.md): one line of code and steps for each platform.**
+
 The button opens AnyTry.app in a new tab with the product photo already loaded. The shopper adds a photo and sees the item on themselves.
 
 - Free for the store: no API key, no subscription, no fee per try-on.
-- No network requests, cookies or tracking before the click.
-- No dependencies. The minified file is about 8 KB.
+- No cookies or tracking, and nothing is sent to AnyTry.app before the click.
+- No dependencies. The minified file is about 13 KB.
 
 Shoppers may pay for try-ons on AnyTry.app. See [Pricing](pricing.md).
 
@@ -45,7 +47,13 @@ If there is no product photo, there is no button.
 
 ## Settings
 
-Set them before the script:
+On the script tag itself:
+
+```html
+<script src="/js/anytry-button.min.js" async data-anytry-layout="photo" data-anytry-corner="bottom-right"></script>
+```
+
+Before the script:
 
 ```html
 <script>
@@ -62,6 +70,10 @@ Or on one placeholder, as `data-anytry-*` attributes:
 
 | Setting | Default | Meaning |
 |---|---|---|
+| `layout` | `button` | `button` (after add to cart), `photo` (on the product photo), `floating` (corner helper), or several with commas |
+| `corner` | by layout | `photo`: `bottom-left`, `bottom-right`, `top-left`, `top-right`. `floating`: `bottom-right`, `bottom-left` |
+| `offset` | `16` | Distance from the edge in pixels for `photo` and `floating` |
+| `photo` | auto | CSS selector of the product photo for the `photo` layout |
 | `label` | by page language | Button text |
 | `lang` | page language | Forces a language code |
 | `style` | `brand` | `brand`, `black`, `white` or `custom` |
@@ -89,7 +101,7 @@ AnyTryAppWidget.refresh({ image: 'https://shop.example/blue.jpg', name: 'Blue dr
 // Only build the link
 AnyTryAppWidget.buildUrl({}, { image: 'https://shop.example/blue.jpg', name: 'Blue dress' });
 
-AnyTryAppWidget.version; // "1.1.0"
+AnyTryAppWidget.version; // "1.2.0"
 ```
 
 ## What is shared
