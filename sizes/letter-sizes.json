@@ -1,0 +1,67 @@
+{
+ "source": "https://anytry.app/en/",
+ "license": "CC BY 4.0",
+ "note": "Typical values. Brands differ.",
+ "rows": [
+  {
+   "letter": "XS",
+   "us": "0-2",
+   "uk": "4-6",
+   "eu": "32-34",
+   "hips_cm_min": 84,
+   "hips_cm_max": 89,
+   "hips_in_min": 33,
+   "hips_in_max": 35
+  },
+  {
+   "letter": "S",
+   "us": "4-6",
+   "uk": "8-10",
+   "eu": "36-38",
+   "hips_cm_min": 90,
+   "hips_cm_max": 95,
+   "hips_in_min": 35.5,
+   "hips_in_max": 37.5
+  },
+  {
+   "letter": "M",
+   "us": "8-10",
+   "uk": "12-14",
+   "eu": "40-42",
+   "hips_cm_min": 96,
+   "hips_cm_max": 103,
+   "hips_in_min": 38,
+   "hips_in_max": 40.5
+  },
+  {
+   "letter": "L",
+   "us": "12-14",
+   "uk": "16-18",
+   "eu": "44-46",
+   "hips_cm_min": 104,
+   "hips_cm_max": 112,
+   "hips_in_min": 41,
+   "hips_in_max": 44
+  },
+  {
+   "letter": "XL",
+   "us": "16-18",
+   "uk": "20-22",
+   "eu": "48-50",
+   "hips_cm_min": 113,
+   "hips_cm_max": 122,
+   "hips_in_min": 44.5,
+   "hips_in_max": 48
+  },
+  {
+   "letter": "2XL",
+   "us": "20-22",
+   "uk": "24-26",
+   "eu": "52-54",
+   "hips_cm_min": 123,
+   "hips_cm_max": 132,
+   "hips_in_min": 48.5,
+   "hips_in_max": 52
+  }
+ ]
+}
