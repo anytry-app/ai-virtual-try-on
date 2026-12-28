@@ -6,6 +6,10 @@ Turn one selfie into styled photos, change a pose, or make a short video from a 
 
 **[Create an AI photoshoot](https://anytry.app/en/ai-photoshoot)**
 
+![AI photoshoot from one selfie: a cafe in Paris](../images/ai-photoshoot-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload a clear selfie or portrait.

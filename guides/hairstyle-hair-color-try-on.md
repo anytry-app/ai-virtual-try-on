@@ -6,6 +6,12 @@ See a haircut or a new color on your own face before the salon appointment, and 
 
 **[Try on a hairstyle](https://anytry.app/en/hairstyle-try-on)**
 
+![Hairstyle and hair color try-on: a bob and red curls on the same selfie](../images/hairstyle-try-on-before-after.jpg)
+
+![Men's haircut try-on before and after: a short textured crop](../images/mens-haircut-try-on-before-after.jpg)
+
+*Examples. The people are AI-generated models.*
+
 ## Step by step
 
 1. Upload a clear photo of your face with your hair visible.

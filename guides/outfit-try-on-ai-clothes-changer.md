@@ -6,6 +6,10 @@ An AI clothes changer replaces the clothes in your photo with an item you choose
 
 **[Try on an outfit](https://anytry.app/en/)**
 
+![AI clothes changer before and after: denim jacket look, green cardigan and skirt](../images/outfit-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload a full-length photo of yourself.

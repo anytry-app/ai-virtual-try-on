@@ -6,6 +6,10 @@ Check the design, size and placement of a tattoo on your own skin while it is st
 
 **[Try on a tattoo](https://anytry.app/en/tattoo-try-on)**
 
+![Tattoo try-on before and after: a fine line branch on the shoulder blade](../images/tattoo-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Take a sharp photo of the place on your body.

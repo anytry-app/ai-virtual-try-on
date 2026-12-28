@@ -6,6 +6,10 @@ A private way to compare bras, sets and shapewear on your own photo before you o
 
 **[Try on lingerie](https://anytry.app/en/lingerie-try-on)**
 
+![Bra try-on before and after: a beige bra under an open shirt](../images/bra-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload your own photo in even light.

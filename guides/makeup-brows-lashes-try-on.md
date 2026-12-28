@@ -6,6 +6,10 @@ Test a makeup look, a brow shape or lashes on your own photo before an event or 
 
 **[Try on makeup](https://anytry.app/en/makeup-try-on)**
 
+![Virtual makeup try-on before and after on the same face](../images/makeup-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload a clear, front-facing photo of your face.

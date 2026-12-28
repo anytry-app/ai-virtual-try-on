@@ -6,6 +6,10 @@ Try on an item on your photo, then turn the result into a short video of you mov
 
 **[Open the video try-on](https://anytry.app/en/video-try-on)** · **[Animate a photo](https://anytry.app/en/animate-photo)**
 
+![Animate a photo: a still portrait on the left, the same person smiling in a video on the right](../images/animate-photo-before-after.gif)
+
+*Example. The person is an AI-generated model.*
+
 ## Four ways to make a video
 
 | You have | What to do | You get |

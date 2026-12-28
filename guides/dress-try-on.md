@@ -6,6 +6,10 @@ A dress can look very different on a model and on you. With a virtual dress try-
 
 **[Try on a dress](https://anytry.app/en/dress-try-on)**
 
+![Virtual dress try-on before and after: a floral mini dress on the same photo](../images/dress-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload a full-length photo with your legs in the frame, so the hem is visible.

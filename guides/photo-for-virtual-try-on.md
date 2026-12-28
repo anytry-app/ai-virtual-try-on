@@ -6,6 +6,10 @@ The photo you upload affects the result more than anything else. One good pictur
 
 **[Upload a photo](https://anytry.app/en/)**
 
+![Which photo to use: full figure for clothes, face for hair and makeup, hand for nails](../images/photo-for-virtual-try-on.jpg)
+
+*Examples. The pictures are AI-generated.*
+
 ## Step by step
 
 1. Stand in even daylight, facing the camera.

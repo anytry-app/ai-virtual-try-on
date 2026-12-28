@@ -6,6 +6,10 @@ Swimwear is hard to choose from a model photo. A virtual try-on shows a bikini, 
 
 **[Try on a swimsuit](https://anytry.app/en/swimsuit-try-on)**
 
+![Bikini try-on before and after: a coral bikini on a beach photo](../images/swimsuit-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Upload a full-length photo of yourself in even light. Use only your own photo for swimwear.

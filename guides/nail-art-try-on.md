@@ -6,6 +6,10 @@ See a manicure on a photo of your own hand, then bring the picture to the salon.
 
 **[Try on nails](https://anytry.app/en/nail-art-try-on)**
 
+![Nail art try-on before and after: French tips with gold on the same hand](../images/nail-art-try-on-before-after.jpg)
+
+*Example. The person is an AI-generated model.*
+
 ## Step by step
 
 1. Take a photo of your hand from above, with fingers slightly apart.
