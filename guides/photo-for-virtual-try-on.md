@@ -31,7 +31,7 @@ The photo you upload affects the result more than anything else. One good pictur
 
 ## The item picture matters too
 
-Use a picture that shows the whole item from the front. A photo on a plain background usually works better than a collage.
+It can show the item alone, on a model, on another person or on a mannequin. Use a picture that shows the whole item from the front. A photo on a plain background usually works better than a collage.
 
 ## Questions
 

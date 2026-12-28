@@ -6,6 +6,7 @@ Practical guides to what you can do with [AnyTry.app](https://anytry.app/en/) an
 
 | Guide | What you will learn |
 |---|---|
+| [How to use AnyTry.app](how-to-use-anytry-app.md) | Every step with pictures, on phone and computer |
 | [Outfits and AI clothes changer](outfit-try-on-ai-clothes-changer.md) | Change clothes in a photo and compare outfits |
 | [Dresses](dress-try-on.md) | Prom, wedding guest, evening and everyday dresses |
 | [Swimsuits and bikinis](swimsuit-bikini-try-on.md) | One-pieces, bikinis and tankinis on your own photo |

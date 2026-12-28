@@ -18,6 +18,7 @@ Let shoppers see your products on their own photo. The AnyTry.app button is free
 | Store | How |
 |---|---|
 | Wix | [Install from the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on) |
+| WooCommerce | [Free plugin](../woocommerce/README.md) |
 | Any site with access to HTML | [Button script](../docs/store-button.md) |
 | Email, social media or a custom button | [Link format](../docs/link-format.md) |
 
