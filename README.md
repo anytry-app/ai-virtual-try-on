@@ -23,7 +23,7 @@ Your face, figure, pose and background are kept, and only the item changes. Deta
 
 | Tool | What it does | Open |
 |---|---|---|
-| Virtual try on clothes | Any piece of clothing on your own photo | [Try on clothes](https://anytry.app/en/) |
+| AI clothes changer | Any piece of clothing on your own photo | [Try on clothes](https://anytry.app/en/) |
 | Virtual fitting room | Items from different stores on the same photo | [Fitting room](https://anytry.app/en/virtual-fitting-room) |
 | Dress try-on | Evening, wedding guest, prom and everyday dresses | [Dresses](https://anytry.app/en/dress-try-on) |
 | Swimsuit try-on | One-pieces, bikinis and tankinis, shown as sold | [Swimsuits](https://anytry.app/en/swimsuit-try-on) |
@@ -34,7 +34,7 @@ Your face, figure, pose and background are kept, and only the item changes. Deta
 | Virtual nail try-on | Nail art on a photo of your hand | [Nails](https://anytry.app/en/nail-art-try-on) |
 | Tattoo try-on | Design, size and placement on your skin | [Tattoos](https://anytry.app/en/tattoo-try-on) |
 
-Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
+Questions about outfits, swimsuits or changing clothes in a photo: [Try on clothes](docs/try-on-clothes.md). Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
 
 ## Where it works
 
@@ -65,6 +65,7 @@ Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own si
 |---|---|
 | [Getting started](docs/getting-started.md) | First try-on, choosing a photo, adding an item |
 | [Features](docs/features.md) | Every tool with its page |
+| [Try on clothes](docs/try-on-clothes.md) | Outfits, dresses, swimsuits, bikinis, bras and AI clothes changer |
 | [Platforms](docs/platforms.md) | Website, web app, Telegram, Chrome, Wix |
 | [Button for stores](docs/store-button.md) | Installation, settings, JavaScript API |
 | [Link format](docs/link-format.md) | URL parameters that open a try-on with an item |
