@@ -4,7 +4,7 @@
 
 This repository is the technical documentation: how the service works, what each tool does, the link format, and the free "Try it on" button for online stores.
 
-[Open AnyTry.app](https://anytry.app/en/) · [Getting started](docs/getting-started.md) · [Guides](guides/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
+[Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
 
 ![AnyTry.app virtual try-on website: your photo on one side, the outfit on the other](https://anytry.app/img/brand/anytry-app-ai-virtual-try-on.jpg)
 
@@ -14,10 +14,22 @@ This repository is the technical documentation: how the service works, what each
 
 1. Open [AnyTry.app](https://anytry.app/en/) in any browser. No sign-up is needed to start.
 2. Upload a photo of yourself. A full-length mirror selfie works best for clothes.
-3. Add the item: paste a product link, upload a screenshot, or pick something from the catalog.
+3. Add the item: paste a product link, upload a picture, or pick something from the catalog. The picture can show the item alone, on a model, on another person or on a mannequin.
 4. Tap **Try it on**, then save or share the result.
 
-Your face, figure, pose and background are kept, and only the item changes. Details: [Getting started](docs/getting-started.md).
+Your face, figure, pose and background are kept, and only the item changes. With pictures: [How to use AnyTry.app step by step](guides/how-to-use-anytry-app.md).
+
+## Simple on phone and computer
+
+- **One screen, three steps:** your photo, the item, one button.
+- **The button guides you:** it says what is still missing and changes when everything is ready.
+- **Same steps everywhere:** phone, tablet and computer, in the browser, with nothing to install.
+- **Results in about 15–40 seconds,** with before and after side by side.
+- **Keep your photo, change the item:** compare several looks without starting again.
+
+## Is the first try-on free?
+
+Yes, the first photo try-on on the website is free in [45 countries and regions](docs/pricing.md#where-the-first-try-on-is-free): the US, Canada, the UK, Australia, New Zealand, most of Europe, Japan, South Korea, Singapore, the UAE and others. After that, prices start from $0.99, shown in your currency before you pay.
 
 ## What you can try on
 
@@ -38,6 +50,7 @@ Questions about outfits, swimsuits or changing clothes in a photo: [Try on cloth
 
 ## Guides
 
+- [How to use AnyTry.app, step by step](guides/how-to-use-anytry-app.md)
 - [Outfits and AI clothes changer](guides/outfit-try-on-ai-clothes-changer.md)
 - [Dresses](guides/dress-try-on.md)
 - [Swimsuits and bikinis](guides/swimsuit-bikini-try-on.md)
@@ -49,6 +62,10 @@ Questions about outfits, swimsuits or changing clothes in a photo: [Try on cloth
 - [AI photoshoots and video](guides/ai-photoshoot-animate-photo.md)
 - [Choosing a photo](guides/photo-for-virtual-try-on.md)
 - [Virtual try-on for online stores](guides/virtual-try-on-for-online-stores.md)
+
+## Size tables
+
+Free conversion tables in CSV and JSON: [bras, swimsuits and S/M/L](sizes/README.md) for US, UK, EU, FR and AU sizes.
 
 ## Where it works
 
@@ -71,7 +88,7 @@ Add a **Try it on · AnyTry.app** button to product pages. It is free for the st
 <script src="/js/anytry-button.min.js" async></script>
 ```
 
-Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own site. The script finds the product photo and name by itself. Setup and options: [Button for stores](docs/store-button.md). To build the link yourself: [Link format](docs/link-format.md).
+Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own site. The script finds the product photo and name by itself. On WooCommerce, use the [free plugin](woocommerce/README.md). Setup and options: [Button for stores](docs/store-button.md). To build the link yourself: [Link format](docs/link-format.md).
 
 ## Documentation
 
@@ -86,7 +103,7 @@ Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own si
 | [Pricing](docs/pricing.md) | Free first try-on, packs, subscription, cancelling |
 | [Privacy and safety](docs/privacy-and-safety.md) | Photos, deletion, age rules |
 | [Troubleshooting](docs/troubleshooting.md) | Links, photos, payments |
-| [FAQ](docs/faq.md) | Short answers |
+| [FAQ](docs/faq.md) | 30 short answers |
 | [Languages](docs/languages.md) | Local names and pages by country |
 
 ## What it can't do
@@ -102,4 +119,4 @@ Users and support: [hello@anytry.app](mailto:hello@anytry.app) · [Support page]
 
 AnyTry.app is not affiliated with AnyTry (anytry.pl), Anytru (anytru.com) or AnyTryOn (anytryon.com).
 
-The button code in [`widget/`](widget/) is under the [MIT License](widget/LICENSE). The AnyTry.app name, logo, screenshots and documentation text are © AnyTry.app.
+The button code in [`widget/`](widget/) is under the [MIT License](widget/LICENSE), the WooCommerce plugin is under GPLv2 or later, and the [size tables](sizes/README.md) are under CC BY 4.0. The AnyTry.app name, logo, screenshots and the rest of the text are © AnyTry.app.
