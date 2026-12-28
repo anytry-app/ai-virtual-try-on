@@ -2,6 +2,8 @@
 
 [← All guides](README.md) · [Documentation](../README.md)
 
+[Español](../i18n/es/how-to-use-anytry-app.md) · [Português](../i18n/pt-br/how-to-use-anytry-app.md) · [Deutsch](../i18n/de/how-to-use-anytry-app.md) · [Français](../i18n/fr/how-to-use-anytry-app.md) · [Italiano](../i18n/it/how-to-use-anytry-app.md) · [Polski](../i18n/pl/how-to-use-anytry-app.md) · [日本語](../i18n/ja/how-to-use-anytry-app.md) · [한국어](../i18n/ko/how-to-use-anytry-app.md)
+
 The try-on takes three steps on one screen: your photo, the item, one button. It works the same way on a phone and on a computer, and you can start without an account.
 
 **[Open AnyTry.app](https://anytry.app/en/)**
@@ -68,7 +70,7 @@ Compare the before and after pictures. Check the length, the neckline and the co
 
 ## More tools
 
-On a computer the tools are in the menu on the left and at the top: clothes color, accessories, hairstyle, pose, location, photoshoot, video and beauty. They follow the same idea: add a photo, choose what to change, start.
+On a computer the tools are in the menu on the left and at the top: clothes color, accessories, hairstyle, pose, location, photoshoot, video and beauty. They follow the same idea: add a photo, choose what to change, start. See [Change the scene or pose](change-scene-pose-edit-photo.md) and [Stylist, colors and accessories](ai-stylist-clothes-color-accessories.md), or [every tool in one list](../docs/features.md).
 
 ## Questions
 

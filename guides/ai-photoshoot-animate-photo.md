@@ -22,6 +22,7 @@ Turn one selfie into styled photos, change a pose, or make a short video from a 
 | I want to | Tool |
 |---|---|
 | Get photos in a new style | [AI photoshoot](https://anytry.app/en/ai-photoshoot) |
+| Move to another place or recreate a shot | [Change the scene](change-scene-pose-edit-photo.md) |
 | Keep my outfit and change the pose | [Change pose](https://anytry.app/en/change-pose-in-photo) |
 | See an outfit on me in motion | [AI video try-on](ai-video-try-on.md) |
 | Make a still photo move | [Animate a photo](https://anytry.app/en/animate-photo) |

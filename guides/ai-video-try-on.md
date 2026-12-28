@@ -2,6 +2,8 @@
 
 [← All guides](README.md) · [Documentation](../README.md)
 
+[Español](../i18n/es/ai-video-try-on.md) · [Português](../i18n/pt-br/ai-video-try-on.md) · [Deutsch](../i18n/de/ai-video-try-on.md) · [Français](../i18n/fr/ai-video-try-on.md) · [Italiano](../i18n/it/ai-video-try-on.md) · [Polski](../i18n/pl/ai-video-try-on.md) · [日本語](../i18n/ja/ai-video-try-on.md) · [한국어](../i18n/ko/ai-video-try-on.md)
+
 Try on an item on your photo, then turn the result into a short video of you moving in it. You can also animate a photo where you already wear the outfit.
 
 **[Open the video try-on](https://anytry.app/en/video-try-on)** · **[Animate a photo](https://anytry.app/en/animate-photo)**

@@ -17,6 +17,8 @@ Practical guides to what you can do with [AnyTry.app](https://anytry.app/en/) an
 | [Nails](nail-art-try-on.md) | Shapes, colors and nail art on your hand |
 | [Tattoos](tattoo-try-on.md) | Size and placement before you ink |
 | [AI video try-on](ai-video-try-on.md) | See clothes on you in motion, animate your own photo, video ideas |
+| [Change the scene, pose or background](change-scene-pose-edit-photo.md) | A new place, pose or shot, and editing a photo with words |
+| [Stylist, colors and accessories](ai-stylist-clothes-color-accessories.md) | Outfit ideas, another color, glasses, jewelry and bags |
 | [AI photoshoots and video](ai-photoshoot-animate-photo.md) | Styled photos, new poses and short videos |
 | [Choosing a photo](photo-for-virtual-try-on.md) | The picture that gives the cleanest result |
 | [Online stores](virtual-try-on-for-online-stores.md) | Add a free try-on button to product pages |
