@@ -136,4 +136,6 @@ Use the free [button for any site](store-button.md), the [WooCommerce plugin](..
 
 No. They are separate services and not affiliated. AnyTry.app is at [anytry.app](https://anytry.app/en/).
 
+More answers: [Questions people take to Reddit](reddit-questions.md).
+
 Another question? Write to [hello@anytry.app](mailto:hello@anytry.app).
