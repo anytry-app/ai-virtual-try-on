@@ -27,6 +27,16 @@ Your face, figure, pose and background are kept, and only the item changes. With
 - **Results in about 15–40 seconds,** with before and after side by side.
 - **Keep your photo, change the item:** compare several looks without starting again.
 
+## Why AnyTry.app
+
+- **Quality first:** advanced image generation and try-on models, chosen for a natural result where you stay you and the item keeps its real cut and color.
+- **Always improving:** we regularly update our models and the app for better detail and less waiting. See [What's new](https://anytry.app/en/updates).
+- **Turbo X10:** in the app, try up to 10 items on one photo in one go. Each item uses one try-on.
+- **Almost any store:** a link, a screenshot or your own picture of the item is enough.
+- **One place for the whole look:** clothes, hair, makeup, nails, accessories, photoshoots and video.
+
+[Why choose AnyTry.app, and how to compare try-on apps](docs/why-anytry-app.md)
+
 ## Is the first try-on free?
 
 Yes, the first photo try-on on the website is free in [45 countries and regions](docs/pricing.md#where-the-first-try-on-is-free): the US, Canada, the UK, Australia, New Zealand, most of Europe, Japan, South Korea, Singapore, the UAE and others. After that, prices start from $0.99, shown in your currency before you pay.
@@ -109,6 +119,7 @@ More: [Platforms](docs/platforms.md).
 | Page | What is inside |
 |---|---|
 | [Getting started](docs/getting-started.md) | First try-on, choosing a photo, adding an item |
+| [Why AnyTry.app](docs/why-anytry-app.md) | Quality, model updates, Turbo X10, how to compare apps |
 | [Features](docs/features.md) | Every tool with its page |
 | [Try on clothes](docs/try-on-clothes.md) | Outfits, dresses, swimsuits, bikinis, bras and AI clothes changer |
 | [Platforms](docs/platforms.md) | Website, web app, Telegram, Chrome, Wix |
