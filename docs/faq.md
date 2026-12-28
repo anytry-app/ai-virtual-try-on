@@ -78,7 +78,7 @@ Yes: [makeup, brows and lashes](../guides/makeup-brows-lashes-try-on.md), [nails
 
 ### 18. Can I make a video from a photo?
 
-Yes. You can [animate a photo](https://anytry.app/en/animate-photo) or turn a try-on into a short video.
+Yes. You can [animate a photo](https://anytry.app/en/animate-photo) or turn a try-on into a [short video of you in the outfit](../guides/ai-video-try-on.md).
 
 ### 19. Can I make an AI photoshoot from a selfie?
 

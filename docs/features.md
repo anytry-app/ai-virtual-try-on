@@ -118,6 +118,12 @@ Pick a viral photo trend, add your selfie and get the trend photo with your face
 
 **How:** Pick a trend → add your selfie → Create.
 
+### [AI video try-on](https://anytry.app/en/video-try-on)
+
+Try on an outfit, then see yourself moving in it.
+
+**How:** Try on an item → tap **Make a video** → choose a motion. [Steps and ideas](../guides/ai-video-try-on.md)
+
 ### [Animate a photo](https://anytry.app/en/animate-photo)
 
 Turn a photo into a short video: a smile, wind in the hair, a glance or a wave.

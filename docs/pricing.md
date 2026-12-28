@@ -34,7 +34,8 @@ One free photo try-on per new user, on the website. The list can change. The sit
 |---|---|
 | One item on one photo | 1 try-on |
 | Turbo | 1 try-on per item |
-| Turning a result into a short video | 2 try-ons |
+| Turning a result into a short video, about 4 seconds | 2 try-ons |
+| Animating your own photo for 4, 8 or 12 seconds | 2, 4 or 6 try-ons |
 | A try-on that fails with a technical error | Not charged |
 | A new attempt after a finished result | 1 try-on |
 
