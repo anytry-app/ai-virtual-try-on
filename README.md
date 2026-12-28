@@ -30,7 +30,8 @@ Your face, figure, pose and background are kept, and only the item changes. With
 ## Why AnyTry.app
 
 - **Quality first:** advanced image generation and try-on models, chosen for a natural result where you stay you and the item keeps its real cut and color.
-- **Always improving:** we regularly update our models and the app for better detail and less waiting. See [What's new](https://anytry.app/en/updates).
+- **Always improving:** we regularly update the models we use and the app for better detail and less waiting. See [What's new](https://anytry.app/en/updates).
+- **Our own development team:** AnyTry.app, the Chrome extension and the store buttons are built and improved in-house.
 - **Turbo X10:** in the app, try up to 10 items on one photo in one go. Each item uses one try-on.
 - **Almost any store:** a link, a screenshot or your own picture of the item is enough.
 - **One place for the whole look:** clothes, hair, makeup, nails, accessories, photoshoots and video.
