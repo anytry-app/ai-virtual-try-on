@@ -2,7 +2,7 @@
 
 [← Documentation](../README.md)
 
-- **First try-on:** free on the website in the US, the UK, Canada, Australia and most of Europe. It covers photos, not video, and isn't available in the Telegram bot.
+- **First try-on:** free on the website in [45 countries and regions](#where-the-first-try-on-is-free), including the US, the UK, Canada, Australia and most of Europe. It covers photos, not video, and isn't available in the Telegram bot.
 - **After that:** prices start from $0.99. The exact price is shown in your local currency before you pay.
 
 | Option | Renews | Do try-ons expire? |
@@ -12,6 +12,21 @@
 | Weekly or monthly subscription | Yes, until you cancel | Unused try-ons don't carry over |
 
 Some subscriptions start with a short trial that becomes the weekly plan unless you cancel.
+
+## Where the first try-on is free
+
+| Region | Countries |
+|---|---|
+| North America | United States, Canada |
+| UK and Ireland | United Kingdom, Ireland |
+| Western Europe | Germany, France, Netherlands, Belgium, Luxembourg, Austria, Switzerland |
+| Southern Europe | Italy, Spain, Portugal, Greece, Cyprus, Malta |
+| Nordic countries | Sweden, Norway, Denmark, Finland, Iceland |
+| Central and Eastern Europe | Poland, Czechia, Slovakia, Slovenia, Croatia, Hungary, Romania, Bulgaria, Estonia, Latvia, Lithuania |
+| Asia and Pacific | Australia, New Zealand, Japan, South Korea, Singapore, Hong Kong, Taiwan |
+| Middle East | Israel, United Arab Emirates, Saudi Arabia, Qatar, Kuwait |
+
+One free photo try-on per new user, on the website. The list can change. The site shows whether it is free for you before you start. In other countries the price is shown in your currency before you pay.
 
 ## What counts as a try-on
 

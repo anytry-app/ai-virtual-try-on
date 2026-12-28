@@ -24,7 +24,7 @@ Yes. It runs in the browser on a phone or computer, and you can [start without s
 
 ### Is virtual try-on free?
 
-The first photo try-on on the website is free in the US, the UK, Canada, Australia and most of Europe. See [Pricing](pricing.md).
+The first photo try-on on the website is free in 45 countries and regions, including the US, the UK, Canada, Australia and most of Europe. See [the full list](pricing.md#where-the-first-try-on-is-free).
 
 ## Dresses
 

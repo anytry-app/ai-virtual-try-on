@@ -14,6 +14,10 @@ Shoppers may pay for try-ons on AnyTry.app. See [Pricing](pricing.md).
 
 Install [AnyTry.app from the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on).
 
+## WooCommerce
+
+Install the free [WooCommerce plugin](../woocommerce/README.md).
+
 ## Any other site
 
 1. Copy [`anytry-button.min.js`](../widget/anytry-button.min.js) to your site.
