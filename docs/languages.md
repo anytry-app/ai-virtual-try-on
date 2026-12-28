@@ -54,3 +54,16 @@ Local names for virtual try-on, with a short guide and the AnyTry.app page for e
 | 简体中文 | Simplified Chinese readers worldwide | [AI 虚拟试衣：用自己的照片在线试穿](../i18n/zh-cn.md) | [AnyTry.app](https://anytry.app/zh-cn/) |
 
 The interface language is chosen on the site. To open an item in a specific language, see [Link format](link-format.md).
+
+## Guides in other languages
+
+| Language | Step by step | Video try-on |
+|---|---|---|
+| Español | [Guía paso a paso](../i18n/es/how-to-use-anytry-app.md) | [Probador en vídeo](../i18n/es/ai-video-try-on.md) |
+| Português | [Passo a passo](../i18n/pt-br/how-to-use-anytry-app.md) | [Provador em vídeo](../i18n/pt-br/ai-video-try-on.md) |
+| Deutsch | [Schritt für Schritt](../i18n/de/how-to-use-anytry-app.md) | [Video-Anprobe](../i18n/de/ai-video-try-on.md) |
+| Français | [Guide étape par étape](../i18n/fr/how-to-use-anytry-app.md) | [Essayage en vidéo](../i18n/fr/ai-video-try-on.md) |
+| Italiano | [Guida passo passo](../i18n/it/how-to-use-anytry-app.md) | [Prova in video](../i18n/it/ai-video-try-on.md) |
+| Polski | [Krok po kroku](../i18n/pl/how-to-use-anytry-app.md) | [Przymiarka wideo](../i18n/pl/ai-video-try-on.md) |
+| 日本語 | [手順ガイド](../i18n/ja/how-to-use-anytry-app.md) | [動画試着](../i18n/ja/ai-video-try-on.md) |
+| 한국어 | [단계별 안내](../i18n/ko/how-to-use-anytry-app.md) | [영상 피팅](../i18n/ko/ai-video-try-on.md) |

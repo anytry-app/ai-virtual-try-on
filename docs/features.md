@@ -48,6 +48,42 @@ Try bras, lingerie sets and shapewear on your own photo, privately, before you o
 
 **How:** Upload your photo → add the bra or set from any store or the catalog → Try it on.
 
+### [Outfit try-on](https://anytry.app/en/outfit-try-on)
+
+A whole look on your photo: a ready look from the catalog or one from a picture.
+
+**How:** Add your photo → choose a look → Try it on.
+
+### [Wedding dress try-on](https://anytry.app/en/wedding-dress-try-on)
+
+See different silhouettes on yourself before you visit the bridal shop.
+
+**How:** Add your photo → add a dress → Try it on.
+
+### [Suit or blazer on your photo](https://anytry.app/en/formal-attire-photo-editor)
+
+Business clothes on your own photo for a CV, LinkedIn or a profile picture.
+
+**How:** Upload a portrait → choose a suit or blazer → Start.
+
+### [AI stylist](https://anytry.app/en/ai-stylist)
+
+Name the occasion and get an outfit idea on your own photo.
+
+**How:** Add a full-length photo → pick the occasion → Style me. [Guide](../guides/ai-stylist-clothes-color-accessories.md)
+
+### Clothes color
+
+Your outfit in another color. The fabric, folds and fit stay.
+
+**How:** Open **Clothes color** in the menu → add a photo → pick a color. [Guide](../guides/ai-stylist-clothes-color-accessories.md)
+
+### [Accessories](https://anytry.app/en/jewelry-try-on)
+
+Jewelry, [glasses](https://anytry.app/en/glasses-try-on), hats, bags, watches and scarves.
+
+**How:** Add your photo → add the item by link or picture → Start. [Guide](../guides/ai-stylist-clothes-color-accessories.md)
+
 ## Hair and beauty
 
 ### [Hairstyle try-on](https://anytry.app/en/hairstyle-try-on)
@@ -85,6 +121,24 @@ See brow shapes, brow lamination and lashes on your own face before the appointm
 See a tattoo design, size and placement on your own skin before you ink.
 
 **How:** Upload a photo of the spot → add the design → Try it on.
+
+### Lipstick and lip shape
+
+Nude, red, pink or berry, matte or gloss, on your own lips. A photo preview, not a forecast of a cosmetic procedure.
+
+**How:** Web app → **Lips** → add a selfie → pick a shade.
+
+### Smile preview
+
+Whiter or more even teeth in your photo. It is not a treatment plan, so ask a dentist what is possible.
+
+**How:** Web app → **Teeth** → add a smiling photo → pick an option.
+
+### Eye color
+
+Blue, green, grey, honey or brown eyes on your own photo.
+
+**How:** Web app → **Eyes** → add a close-up photo → pick a color.
 
 ## Photo and video
 
@@ -129,3 +183,41 @@ Try on an outfit, then see yourself moving in it.
 Turn a photo into a short video: a smile, wind in the hair, a glance or a wave.
 
 **How:** Upload a photo → pick a motion → Animate.
+
+### Change the location or background
+
+Move to a beach, a city street or a cafe. Your face and outfit stay.
+
+**How:** Open **Location** → add your photo → pick or describe a place. [Guide](../guides/change-scene-pose-edit-photo.md)
+
+### Edit a photo with words
+
+Change the light, colors, clothes or background, remove an object or add one.
+
+**How:** Add a photo → **Edit** → write one clear change. [Guide](../guides/change-scene-pose-edit-photo.md)
+
+### Create a picture from words
+
+A new picture from your description. No photo is needed.
+
+**How:** Web app → **Create** → describe the subject, place, light and style.
+
+### Create a video from a photo and words
+
+Write what should happen: "she turns, smiles and walks to the window". The clip is 4, 8 or 12 seconds long.
+
+**How:** Web app → **Create video** → add a photo → describe the action.
+
+### Copy the motion from a video
+
+The person in your photo repeats a dance or a walk from a sample video. Use clips you have the right to use.
+
+**How:** Web app → **Copy video** → add a full-length photo → add a sample video.
+
+### Edit a video with words
+
+Change the clothes, colors, background or time of day in a short clip.
+
+**How:** Web app → **Edit video** → add a clip → write one change. [Video guide](../guides/ai-video-try-on.md)
+
+The web app is at [app.anytry.app](https://app.anytry.app/).
