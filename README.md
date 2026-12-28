@@ -72,6 +72,7 @@ Point at a product photo in an online store, click **Try on in AnyTry**, and see
 - [Outfits and AI clothes changer](guides/outfit-try-on-ai-clothes-changer.md)
 - [AI video try-on](guides/ai-video-try-on.md)
 - [Dresses](guides/dress-try-on.md)
+- [Wedding dresses at home](guides/wedding-dress-try-on.md)
 - [Swimsuits and bikinis](guides/swimsuit-bikini-try-on.md)
 - [Bras and lingerie](guides/bra-lingerie-try-on.md)
 - [Hairstyles and hair color](guides/hairstyle-hair-color-try-on.md)
@@ -110,6 +111,7 @@ More: [Platforms](docs/platforms.md).
 | [Privacy and safety](docs/privacy-and-safety.md) | Photos, deletion, age rules |
 | [Troubleshooting](docs/troubleshooting.md) | Links, photos, payments |
 | [FAQ](docs/faq.md) | 30 short answers |
+| [Questions people take to Reddit](docs/reddit-questions.md) | Straight answers: accuracy, stores, swimwear, bras, hair, price, privacy |
 | [Languages](docs/languages.md) | Local names and pages by country |
 
 ## What it can't do
