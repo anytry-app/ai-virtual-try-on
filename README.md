@@ -2,7 +2,7 @@
 
 **[AnyTry.app](https://anytry.app/en/)** is an AI virtual try-on service. Upload a photo of yourself, add clothes from almost any online store by link or screenshot, and see that item on you, usually in 15–40 seconds.
 
-This repository is the technical documentation: how the service works, what each tool does, the link format, and the free "Try it on" button for online stores.
+This is the user guide: what AnyTry.app does, how to use each tool, what it costs and how your photos are handled. You don't need any technical knowledge. Store owners will find their part at the end.
 
 [Open AnyTry.app](https://anytry.app/en/) · [How to use it](guides/how-to-use-anytry-app.md) · [Guides](guides/README.md) · [Chrome extension](chrome-extension/README.md) · [Button for stores](docs/store-button.md) · [FAQ](docs/faq.md) · [35 languages](docs/languages.md)
 
@@ -48,6 +48,12 @@ Yes, the first photo try-on on the website is free in [45 countries and regions]
 
 Questions about outfits, swimsuits or changing clothes in a photo: [Try on clothes](docs/try-on-clothes.md). Photoshoot, video and photo editing tools are listed in [Features](docs/features.md).
 
+## Video: see yourself moving in the outfit
+
+Try on an item and tap **Make a video**, or upload a photo where you already wear it and bring it to life. You can turn, take a few runway steps, smile or describe your own motion, then post the clip to TikTok, Reels or Stories.
+
+**[AI video try-on](https://anytry.app/en/video-try-on)** · **[Animate a photo](https://anytry.app/en/animate-photo)** · [Steps and video ideas](guides/ai-video-try-on.md)
+
 ## Chrome extension: try on from any store page
 
 Point at a product photo in an online store, click **Try on in AnyTry**, and see the item on you in a side panel next to the store.
@@ -60,6 +66,7 @@ Point at a product photo in an online store, click **Try on in AnyTry**, and see
 
 - [How to use AnyTry.app, step by step](guides/how-to-use-anytry-app.md)
 - [Outfits and AI clothes changer](guides/outfit-try-on-ai-clothes-changer.md)
+- [AI video try-on](guides/ai-video-try-on.md)
 - [Dresses](guides/dress-try-on.md)
 - [Swimsuits and bikinis](guides/swimsuit-bikini-try-on.md)
 - [Bras and lingerie](guides/bra-lingerie-try-on.md)
@@ -87,18 +94,7 @@ Free conversion tables in CSV and JSON: [bras, swimsuits and S/M/L](sizes/README
 
 More: [Platforms](docs/platforms.md).
 
-## For online stores
-
-Add a **Try it on · AnyTry.app** button to product pages. It is free for the store, needs no API key, and sends nothing until a shopper clicks.
-
-```html
-<div data-anytry-button></div>
-<script src="/js/anytry-button.min.js" async></script>
-```
-
-Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own site. The script finds the product photo and name by itself. On WooCommerce, use the [free plugin](woocommerce/README.md). Setup and options: [Button for stores](docs/store-button.md). To build the link yourself: [Link format](docs/link-format.md).
-
-## Documentation
+## All pages
 
 | Page | What is inside |
 |---|---|
@@ -106,8 +102,6 @@ Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own si
 | [Features](docs/features.md) | Every tool with its page |
 | [Try on clothes](docs/try-on-clothes.md) | Outfits, dresses, swimsuits, bikinis, bras and AI clothes changer |
 | [Platforms](docs/platforms.md) | Website, web app, Telegram, Chrome, Wix |
-| [Button for stores](docs/store-button.md) | Installation, settings, JavaScript API |
-| [Link format](docs/link-format.md) | URL parameters that open a try-on with an item |
 | [Pricing](docs/pricing.md) | Free first try-on, packs, subscription, cancelling |
 | [Privacy and safety](docs/privacy-and-safety.md) | Photos, deletion, age rules |
 | [Troubleshooting](docs/troubleshooting.md) | Links, photos, payments |
@@ -121,10 +115,18 @@ Host [`widget/anytry-button.min.js`](widget/anytry-button.min.js) on your own si
 - It doesn't make explicit images. Items are shown as they are sold.
 - It is for adults 18 and over, with their own photo or one they have permission to use.
 
+## For store owners
+
+Let shoppers see your clothes on their own photo. It is free for the store and needs no API key.
+
+- **Wix:** [AnyTry.app in the Wix App Market](https://www.wix.com/app-market/untitled-anytry-app-virtual-try-on)
+- **WooCommerce:** [free plugin](woocommerce/README.md)
+- **Any other site:** [button for stores](docs/store-button.md) or a [plain link](docs/link-format.md)
+
 ## Contact
 
 Users and support: [hello@anytry.app](mailto:hello@anytry.app) · [Support page](https://anytry.app/support/) · [Terms](https://anytry.app/terms/) · [Privacy Policy](https://anytry.app/privacy/)
 
 AnyTry.app is not affiliated with AnyTry (anytry.pl), Anytru (anytru.com) or AnyTryOn (anytryon.com).
 
-The button code in [`widget/`](widget/) is under the [MIT License](widget/LICENSE), the WooCommerce plugin is under GPLv2 or later, and the [size tables](sizes/README.md) are under CC BY 4.0. The AnyTry.app name, logo, screenshots and the rest of the text are © AnyTry.app.
+The button code in [`widget/`](widget/) is under the [MIT License](widget/LICENSE), the WooCommerce plugin is under GPLv2 or later, and the [size tables](sizes/README.md) are under CC BY 4.0. The AnyTry.app name, logo, design, screenshots and the rest of the text are © AnyTry.app, all rights reserved: see [Copyright and permitted use](COPYRIGHT.md).
